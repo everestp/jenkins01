@@ -11,7 +11,7 @@ pipeline {
         
         stage('Build Docker Image') {
             steps {
-            sh 'cd jenkin01 && sudo docker build -t susigugh . && sudo docker image ls'
+            sh 'cd jenkin01 &&  docker build -t susigugh . && docker image ls'
             }
         }
         
